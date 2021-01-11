@@ -1,6 +1,4 @@
-<div align="center">
-    <h1>Enunciado de la práctica</h1>
-</div>
+<h1 align="center">Enunciado de la práctica</h1>
 
 Vamos a implementar una app Android emulando un juego educativo de preguntas y respuestas basándonos en el juego de cartas Animales salvajes – Top Trump.
 
