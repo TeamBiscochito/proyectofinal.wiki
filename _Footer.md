@@ -1,1 +1,1 @@
-<h2 align="center">© 2020-2021 Contribuciones por: Pablo, Gabriel, Manuel, Oleg</h2>
+<h4 align="center">© 2020-2021 Contribuciones por: Pablo, Gabriel, Manuel, Oleg</h2>
