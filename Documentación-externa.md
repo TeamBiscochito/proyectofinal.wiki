@@ -1,0 +1,3 @@
+Documentación externa
+
+-- Links, foros de ayuda...
