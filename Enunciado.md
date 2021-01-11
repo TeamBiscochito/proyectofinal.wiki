@@ -1,1 +1,3 @@
-<div align="center"># Enunciado de la práctica</div>
+<div align="center">
+    <h1>Enunciado de la práctica</h1>
+</div>
