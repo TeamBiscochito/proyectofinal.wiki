@@ -2,13 +2,13 @@
     <h1>Enunciado de la práctica</h1>
 </div>
 
-![Imagen Juego](https://i.imgur.com/ftoLqHo.png)Vamos a implementar una app Android emulando un juego educativo de preguntas y respuestas basándonos en el juego de cartas Animales salvajes – Top Trump.
+Vamos a implementar una app Android emulando un juego educativo de preguntas y respuestas basándonos en el juego de cartas Animales salvajes – Top Trump.
 
 Al ejecutar por primera vez la aplicación se introduce una clave de acceso para entrar al modo de administración que se guardará como preferencia compartida.
 
 A continuación, se pueden definir los diferentes jugadores que van a participar en el juego, para ello se introduce el nombre del jugador y se selecciona de entre una serie de iconos de avatar disponibles.
 
-En posteriores ejecuciones de la app saldrá en la pantalla inicial la lista de jugadores con su avatar, para que el jugador pueda seleccionar con qué personaje se inicia el juego. A través del menú también se podrá entrar en modo administración, para lo cual se tendrá que introducir la clave de administración.
+![Imagen Juego](https://i.imgur.com/ftoLqHo.png)En posteriores ejecuciones de la app saldrá en la pantalla inicial la lista de jugadores con su avatar, para que el jugador pueda seleccionar con qué personaje se inicia el juego. A través del menú también se podrá entrar en modo administración, para lo cual se tendrá que introducir la clave de administración.
 
 En el juego se le mostrará la foto del animal y se le harán las preguntas correspondientes sobre este. Se llevará el número de respuestas y el número de aciertos.
 
