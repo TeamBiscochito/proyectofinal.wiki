@@ -1,7 +1,7 @@
 <h1 align="center">Enunciado de la práctica</h1>
 Vamos a implementar una app Android emulando un juego educativo de preguntas y respuestas basándonos en el juego de cartas Animales salvajes – Top Trump.
 
-<img align="left" width="100" height="100" src="https://i.imgur.com/ftoLqHo.png">Al ejecutar por primera vez la aplicación se introduce una clave de acceso para entrar al modo de administración que se guardará como preferencia compartida.
+<img align="left" src="https://i.imgur.com/ftoLqHo.png">Al ejecutar por primera vez la aplicación se introduce una clave de acceso para entrar al modo de administración que se guardará como preferencia compartida.
 
 A continuación, se pueden definir los diferentes jugadores que van a participar en el juego, para ello se introduce el nombre del jugador y se selecciona de entre una serie de iconos de avatar disponibles.
 
