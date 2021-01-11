@@ -1,7 +1,9 @@
 <h1 align="center">Enunciado de la práctica</h1>
 Vamos a implementar una app Android emulando un juego educativo de preguntas y respuestas basándonos en el juego de cartas Animales salvajes – Top Trump.
 
-<br><img align="left" src="https://i.imgur.com/ftoLqHo.png">Al ejecutar por primera vez la aplicación se introduce una clave de acceso para entrar al modo de administración que se guardará como preferencia compartida.
+<br><img align="left" src="https://i.imgur.com/ftoLqHo.png">
+
+<div align="justify">Al ejecutar por primera vez la aplicación se introduce una clave de acceso para entrar al modo de administración que se guardará como preferencia compartida.
 
 A continuación, se pueden definir los diferentes jugadores que van a participar en el juego, para ello se introduce el nombre del jugador y se selecciona de entre una serie de iconos de avatar disponibles.
 
@@ -24,3 +26,4 @@ Las tablas de la base de datos serán las siguientes:
 - Usuario: id, nombre, avatar, número de respuestas, número de respuestas correctas
 - Carta: id, url foto, nombre animal, descripción
 - Pregunta: id, id de la carta, pregunta, respuesta
+</div>
