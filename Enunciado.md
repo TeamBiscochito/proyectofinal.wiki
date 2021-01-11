@@ -1,0 +1,1 @@
+<div align="center">Enunciado de la práctica</div>
