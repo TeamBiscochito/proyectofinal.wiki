@@ -13,6 +13,9 @@
       - Pequeño menú de navegación (Toolbar), collapsing...
 
 - Layout para disposicón sobre todos los dispositivos
-   - Disposición para móviles menos de 5 pulgadas, tanto vertical como horizontal.
+   - Disposición para móviles menos 5 pulgadas, tanto vertical como horizontal.
    - Disposición para móviles normal 5-7 pulgadas.
-   - Disposición para tablets normal de 7+, tanto vertical como horizontal.
+   - Disposición para tablets normal 7+, tanto vertical como horizontal.
+
+- Creación de ProgressBar
+   - ProgressBar redondo, o en linear cuando se conecte hacia el servidor o recursos externos o incluso internos cuando queremos acceder a la base de datos
