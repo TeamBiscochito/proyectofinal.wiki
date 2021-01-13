@@ -6,11 +6,11 @@
    - Puede ser con Glide, de los últimos proyectos que hicimos con pilar.
    - View Pager2, con varias fotos subidas donde se van moviendo en lateral.
 
-- Menú de navegación para el usuario - Cuando inicie sesión
-   - NavigationDrawer
-      - Pequeño menú de navegación lateral de izquierda a derecha.
-   - Menu Toolbar
-      - Pequeño menú de navegación (Toolbar), collapsing...
+- <del>Menú de navegación para el usuario - Cuando inicie sesión</del>
+   - <del>NavigationDrawer</del>
+      - <del>Pequeño menú de navegación lateral de izquierda a derecha.</del>
+   - <del>Menu Toolbar</del>
+      - <del>Pequeño menú de navegación (Toolbar), collapsing...</del>
 
 - Layout para disposicón sobre todos los dispositivos
    - Disposición para móviles menos 5 pulgadas, tanto vertical como horizontal.
@@ -19,3 +19,6 @@
 
 - Creación de ProgressBar
    - ProgressBar redondo, o en linear cuando se conecte hacia el servidor o recursos externos o incluso internos cuando queremos acceder a la base de datos
+
+- Botón de ajustes
+   - Entrar en el menú de usuario
