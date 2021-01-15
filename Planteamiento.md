@@ -22,3 +22,6 @@
 
 - Botón de ajustes
    - Entrar en el menú de usuario
+
+- Footer
+   - Al iniciar la aplicación poner Team Biscochito abjo copyright etc.
