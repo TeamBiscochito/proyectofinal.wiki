@@ -7,7 +7,7 @@
 * Enlace a la última versión más actualizada -> https://github.com/TeamBiscochito/proyectofinal/releases/tag/v0.1.0
 * Enlace a la página Web -> https://teambiscochito.github.io/animales-salvajes-web/
 * Enlace a Laravel -> https://informatica.ieszaidinvergeles.org:9022/LaravelFinal/
-### Seguimiento del proyecto -> 
+* Enlace a documentación JavaDoc -> https://informatica.ieszaidinvergeles.org:9022/Javadoc%20Web%20-%20Aniamles%20Salvajes/Team%20Biscochito%20-%20Javadoc%20Web/
 
 ## Miembros del equipo:
 
