@@ -3,8 +3,10 @@
 * Wiki -> https://github.com/TeamBiscochito/proyectofinal/wiki
 * Enlace proyecto App -> https://github.com/TeamBiscochito/proyectofinal
 * Enlace proyecto Web -> https://github.com/TeamBiscochito/animales-salvajes-web
+* Enlace proyecto Laravel -> https://github.com/TeamBiscochito/proyectofinal-laravel
 * Enlace a la última versión más actualizada -> https://github.com/TeamBiscochito/proyectofinal/releases/tag/v0.1.0
 * Enlace a la página Web -> https://teambiscochito.github.io/animales-salvajes-web/
+* Enlace a Laravel -> https://informatica.ieszaidinvergeles.org:9022/LaravelFinal/
 
 ## Miembros del equipo:
 
