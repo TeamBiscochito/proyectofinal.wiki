@@ -1,4 +1,4 @@
-# [Inicio Wiki](TeamBiscochito/proyectofinal/wiki/)
+# [Inicio Wiki](https://github.com/TeamBiscochito/proyectofinal/wiki)
 
 # Introducción
 
