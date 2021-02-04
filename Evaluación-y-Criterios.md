@@ -13,6 +13,7 @@ Proyecto con más nota 10, y de ahí se va bajando.
 ### Parte de Rut
 - Recycler
 - Batería
+- Navegación
 - Otros elementos
 
 ### Parte de Pilar
