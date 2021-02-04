@@ -5,7 +5,7 @@
 - [Instalación](instalación)
 ---
 
-* **[Inicio](https://github.com/TeamBiscochito/proyectofinal/wiki/Inicio)**
+* **[Inicio](https://github.com/TeamBiscochito/proyectofinal/wiki)**
 * **[Enunciado](https://github.com/TeamBiscochito/proyectofinal/wiki/Enunciado)**
 * **[Planteamiento](https://github.com/TeamBiscochito/proyectofinal/wiki/Planteamiento)**
 * **[Brainsotrming](https://github.com/TeamBiscochito/proyectofinal/wiki/Brainsotrming)**
