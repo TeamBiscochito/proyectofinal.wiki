@@ -9,7 +9,7 @@
 - [Fases para realizar una correcta instalación de la aplicación](instalación)
 ---
 
-* **[Información sobre nuestro equipo quienes somos](https://github.com/TeamBiscochito/proyectofinal/wiki/Inicio)**
+* **[Información sobre nuestro equipo quienes somos](https://github.com/TeamBiscochito/proyectofinal/wiki)**
 * **[Enunciado de la práctica](https://github.com/TeamBiscochito/proyectofinal/wiki/Enunciado)**
 * **[Lluvia de idea posteriormente movida al tema proyecto de Team Biscochito, + información](https://github.com/TeamBiscochito/proyectofinal/wiki/Planteamiento)**
 * **[Importación para contribuir en el proyecto](https://github.com/TeamBiscochito/proyectofinal/wiki/Documentaci%C3%B3n)**
