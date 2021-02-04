@@ -7,6 +7,7 @@
 - [https://www.atlassian.com/software/sourcetree](https://www.atlassian.com/software/sourcetree)
 - [https://squidfunk.github.io/mkdocs-material/getting-started/](https://squidfunk.github.io/mkdocs-material/getting-started/)
 - [https://stackoverflow.com/questions/29686681/how-to-merge-files-from-one-branchs-directory-into-another-branch](https://stackoverflow.com/questions/29686681/how-to-merge-files-from-one-branchs-directory-into-another-branch)
+- 
 
 # Aplicación en Android:
 
@@ -20,12 +21,17 @@
 - [https://www.youtube.com/watch?v=195RY7jCuZg&ab_channel=DesignSense](https://www.youtube.com/watch?v=195RY7jCuZg&ab_channel=DesignSense)
 - [https://www.youtube.com/watch?v=lmCH_v3cngc&ab_channel=iloveui](https://www.youtube.com/watch?v=lmCH_v3cngc&ab_channel=iloveui)
 - [https://o7planning.org/12745/android-progressbar](https://o7planning.org/12745/android-progressbar)
+- [https://stackoverflow.com/questions/16480867/system-exit0-doesnt-close-all-my-activities](https://stackoverflow.com/questions/16480867/system-exit0-doesnt-close-all-my-activities)
+- [https://www.tothenew.com/blog/why-is-generic-array-creation-not-allowed-in-java/](https://www.tothenew.com/blog/why-is-generic-array-creation-not-allowed-in-java/)
+- [https://stackoverflow.com/questions/37156447/unchecked-cast-java-lang-object-to-java-util-list](https://stackoverflow.com/questions/37156447/unchecked-cast-java-lang-object-to-java-util-list)
+- [https://www.youtube.com/watch?v=Lb-GKLNWwi0&ab_channel=anErik](https://www.youtube.com/watch?v=Lb-GKLNWwi0&ab_channel=anErik)
 - [https://www.youtube.com/watch?v=1MzFfZqcnYk&ab_channel=VishalKamboj](https://www.youtube.com/watch?v=1MzFfZqcnYk&ab_channel=VishalKamboj)
 - [https://www.raywenderlich.com/2945946-glide-tutorial-for-android-getting-started](https://www.raywenderlich.com/2945946-glide-tutorial-for-android-getting-started)
 - [https://www.thedroidsonroids.com/blog/how-to-add-card-flip-animation-to-your-android-app](https://www.thedroidsonroids.com/blog/how-to-add-card-flip-animation-to-your-android-app)
 - [https://www.youtube.com/watch?v=DnXWcGmLHHs](https://www.youtube.com/watch?v=DnXWcGmLHHs)
 
 # Página Web:
+
 
 - [https://www.impressivewebs.com/demo-files/css-opacity/](https://www.impressivewebs.com/demo-files/css-opacity/)
 - [https://www.impressivewebs.com/demo-files/css-opacity/](https://www.impressivewebs.com/demo-files/css-opacity/)
