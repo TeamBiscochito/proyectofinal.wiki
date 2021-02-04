@@ -8,7 +8,7 @@
 * **[Inicio](https://github.com/TeamBiscochito/proyectofinal/wiki)**
 * **[Enunciado](https://github.com/TeamBiscochito/proyectofinal/wiki/Enunciado)**
 * **[Planteamiento](https://github.com/TeamBiscochito/proyectofinal/wiki/Planteamiento)**
-* **[Brainsotrming](https://github.com/TeamBiscochito/proyectofinal/wiki/Brainsotrming)**
+* **[Brainstorming](https://github.com/TeamBiscochito/proyectofinal/wiki/Brainstorming)**
 * **[Evaluación y criterios](https://github.com/TeamBiscochito/proyectofinal/wiki/Evaluaci%C3%B3n-y-Criterios)**
 * **[Plantilla README.md](https://github.com/TeamBiscochito/proyectofinal/blob/master/README.md)**
 
