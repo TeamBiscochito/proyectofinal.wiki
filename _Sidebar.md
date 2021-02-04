@@ -15,7 +15,7 @@
 # Recursos externos
 * [Documentación externa](https://github.com/TeamBiscochito/proyectofinal/wiki/Documentaci%C3%B3n-externa)
 
-### Versión de Android Studio (App Animales Salvajes)
+# Versión de Android Studio (App Animales Salvajes)
 * [Versión v0.0.1](https://github.com/TeamBiscochito/proyectofinal/releases/tag/v0.0.1)
 * [Versión v0.0.2](https://github.com/TeamBiscochito/proyectofinal/releases/tag/v0.0.2)
 * [Versión v0.0.5](https://github.com/TeamBiscochito/proyectofinal/releases/tag/v0.0.5)
@@ -24,9 +24,9 @@
 * [Versión v0.1.0](https://github.com/TeamBiscochito/proyectofinal/releases/tag/v0.1.0)
 * [Versión v0.1.2](https://github.com/TeamBiscochito/proyectofinal/releases/tag/v0.1.2)
 
-### Versión de Página Web (App Animales Salvajes)
+# Versión de Página Web (App Animales Salvajes)
 * [Versión v0.0.1](https://github.com/TeamBiscochito/animales-salvajes-web/releases/tag/v0.1.0)
 * [Versión v0.1.0](https://github.com/TeamBiscochito/animales-salvajes-web/releases/tag/v0.0.1)
 
-### Versión de Laravel (App Animales Salvajes)
+# Versión de Laravel (App Animales Salvajes)
 * [Versión v0.1.0](https://github.com/TeamBiscochito/proyectofinal-laravel/releases/tag/v0.1.0)
