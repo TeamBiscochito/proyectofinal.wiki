@@ -1,11 +1,11 @@
-# [Inicio Wiki](https://github.com/TeamBiscochito/proyectofinal/wiki)
+# [Inicio Wiki](https://github.com/TeamBiscochito/proyectofinal/wiki/Introducción-al-proyecto)
 
 # Introducción
 
 - [Instalación](instalación)
 ---
 
-* **[Inicio](https://github.com/TeamBiscochito/proyectofinal/wiki)**
+* **[Inicio](https://github.com/TeamBiscochito/proyectofinal/wiki/Introducción-al-proyecto)**
 * **[Enunciado](https://github.com/TeamBiscochito/proyectofinal/wiki/Enunciado)**
 * **[Planteamiento](https://github.com/TeamBiscochito/proyectofinal/wiki/Planteamiento)**
 * **[Brainsotrming](https://github.com/TeamBiscochito/proyectofinal/wiki/Brainsotrming)**
