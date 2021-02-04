@@ -20,6 +20,7 @@ Proyecto con más nota 10, y de ahí se va bajando.
 - Interfaces que queden bonitas
 - Sean responsive (mayoría de móviles)
 - En nuestro caso Layout para Tablet
+- Navegación
 
 ### Parte de Carmelo
 - Uso de Laravel
