@@ -25,3 +25,5 @@
 
 - Footer
    - Al iniciar la aplicación poner Team Biscochito abjo copyright etc.
+
+<div align="center"><h1><a href="https://github.com/orgs/TeamBiscochito/projects/1">BRAINSTORMING MOVIDO - IDEAS PROYECTO</a></h1></div>
