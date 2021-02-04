@@ -1,4 +1,4 @@
-# Bienvenido a la Wiki de Animales Salvajes -> Team Biscochito
+<div align="center"><h1>Bienvenido a la Wiki de Animales Salvajes</h1></div>
 
 * Wiki -> https://github.com/TeamBiscochito/proyectofinal/wiki
 * Enlace proyecto App -> https://github.com/TeamBiscochito/proyectofinal
@@ -12,3 +12,5 @@
 1. >     Manuel García Arquelladas
 1. >     Oleg Fernández-Llebrez Rodríguez
 1. >     Pablo Javier Jáimez Cobos
+
+<div align="center"><h1>Team Biscochito</h1></div>
