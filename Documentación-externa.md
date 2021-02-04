@@ -28,9 +28,23 @@
 - [https://www.raywenderlich.com/2945946-glide-tutorial-for-android-getting-started](https://www.raywenderlich.com/2945946-glide-tutorial-for-android-getting-started)
 - [https://www.thedroidsonroids.com/blog/how-to-add-card-flip-animation-to-your-android-app](https://www.thedroidsonroids.com/blog/how-to-add-card-flip-animation-to-your-android-app)
 - [https://www.youtube.com/watch?v=DnXWcGmLHHs](https://www.youtube.com/watch?v=DnXWcGmLHHs)
+- [https://docs.oracle.com/en/java/javase/11/tools/javadoc.html](https://docs.oracle.com/en/java/javase/11/tools/javadoc.html)
+- [https://www.oracle.com/technical-resources/articles/java/javadoc-tool.html](https://www.oracle.com/technical-resources/articles/java/javadoc-tool.html)
+- [https://www.it-swarm-es.com/es/java/como-hacer-referencia-un-metodo-en-javadoc/973121492/](https://www.it-swarm-es.com/es/java/como-hacer-referencia-un-metodo-en-javadoc/973121492/)
+- [https://www.aprenderaprogramar.com/index.php?option=com_content&view=article&id=646:documentar-proyectos-java-con-javadoc-comentarios-simbolos-tags-deprecated-param-etc-cu00680b&catid=68&Itemid=188](https://www.aprenderaprogramar.com/index.php?option=com_content&view=article&id=646:documentar-proyectos-java-con-javadoc-comentarios-simbolos-tags-deprecated-param-etc-cu00680b&catid=68&Itemid=188)
+- [https://stackoverflow.com/questions/24952312/ontouchlistener-warning-ontouch-should-call-viewperformclick-when-a-click-is-d](https://stackoverflow.com/questions/24952312/ontouchlistener-warning-ontouch-should-call-viewperformclick-when-a-click-is-d)
+- [https://stackoverflow.com/questions/24832497/avoid-passing-null-as-the-view-root-need-to-resolve-layout-parameters-on-the-in](https://stackoverflow.com/questions/24832497/avoid-passing-null-as-the-view-root-need-to-resolve-layout-parameters-on-the-in)
+- [https://stackoverflow.com/questions/24672749/raw-use-of-parameterized-class](https://stackoverflow.com/questions/24672749/raw-use-of-parameterized-class)
+- [https://stackoverflow.com/questions/49094158/unchecked-assignment-in-java](https://stackoverflow.com/questions/49094158/unchecked-assignment-in-java)
+- [https://stackoverflow.com/questions/8937380/how-to-set-id-of-dynamic-created-layout/8937423](https://stackoverflow.com/questions/8937380/how-to-set-id-of-dynamic-created-layout/8937423)
+- [https://umhandroid.momrach.es/naming-conventions/](https://umhandroid.momrach.es/naming-conventions/)
+- [https://stackoverflow.com/questions/12870537/android-naming-convention/34428819](https://stackoverflow.com/questions/12870537/android-naming-convention/34428819)
+- [https://stackoverflow.com/questions/7165582/are-there-conventions-on-how-to-name-resources](https://stackoverflow.com/questions/7165582/are-there-conventions-on-how-to-name-resources)
+- [https://umhandroid.momrach.es/naming-conventions/](https://umhandroid.momrach.es/naming-conventions/)
+- [https://es.stackoverflow.com/questions/64469/como-superponer-un-layout-encima-de-otro-layout](https://es.stackoverflow.com/questions/64469/como-superponer-un-layout-encima-de-otro-layout)
+- [https://stackoverflow.com/questions/33051309/number-formatting-does-not-take-into-account-locale-settings-consider-using-str](https://stackoverflow.com/questions/33051309/number-formatting-does-not-take-into-account-locale-settings-consider-using-str)
 
 # Página Web:
-
 
 - [https://www.impressivewebs.com/demo-files/css-opacity/](https://www.impressivewebs.com/demo-files/css-opacity/)
 - [https://www.impressivewebs.com/demo-files/css-opacity/](https://www.impressivewebs.com/demo-files/css-opacity/)
@@ -43,3 +57,8 @@
 - [https://code.tutsplus.com/tutorials/submit-a-form-without-page-refresh-using-jquery--net-59](https://code.tutsplus.com/tutorials/submit-a-form-without-page-refresh-using-jquery--net-59)
 - [https://codepen.io/drehimself/pen/QNXpyp](https://codepen.io/drehimself/pen/QNXpyp)
 - [https://www.youtube.com/watch?v=enjhlnqaXOE&ab_channel=DataVizForAll](https://www.youtube.com/watch?v=enjhlnqaXOE&ab_channel=DataVizForAll)
+- [https://htmlcolorcodes.com/es/selector-de-color/](https://htmlcolorcodes.com/es/selector-de-color/)
+- [https://bootstrapmade.com/](https://bootstrapmade.com/)
+- [https://colorlib.com/](https://colorlib.com/)
+- [https://codebeautify.org/html-to-php-converter](https://codebeautify.org/html-to-php-converter)
+- [https://miketricking.github.io/bootstrap-image-hover/](https://miketricking.github.io/bootstrap-image-hover/)
