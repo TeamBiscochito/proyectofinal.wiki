@@ -7,7 +7,6 @@
 - [https://www.atlassian.com/software/sourcetree](https://www.atlassian.com/software/sourcetree)
 - [https://squidfunk.github.io/mkdocs-material/getting-started/](https://squidfunk.github.io/mkdocs-material/getting-started/)
 - [https://stackoverflow.com/questions/29686681/how-to-merge-files-from-one-branchs-directory-into-another-branch](https://stackoverflow.com/questions/29686681/how-to-merge-files-from-one-branchs-directory-into-another-branch)
-- 
 
 # Aplicación en Android:
 
